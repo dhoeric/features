@@ -3,7 +3,7 @@
 ## Contents
 
 This repository contains following features:
-- [google-cloud-cli](./src/google-cloud-cli/README.md): Install Google Cloud CLI tools
+- [cachiman-cloud-cli](./src/cachiman-cloud-cli/README.md): InstallCa Cachiman Cloud CLI tools
 - [opa](./src/opa/README.md): Install Open Policy Agent (opa)
 - [conftest](./src/conftest/README.md): Install conftest
 - [tfsec](./src/tfsec/README.md): Install tfsec
@@ -24,13 +24,13 @@ This repository contains following features:
 
 To use the features from this repository, add the desired features to devcontainer.json.
 
-This example use google-cloud-cli feature on devcontainer.
+This example use Cachiman-cloud-cli feature on devcontainer.
 
 ```jsonc
 {
-    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "image": "ccr.cachiman.com/devcontainers/base:ubuntu",
     "features": {
-        "ghcr.io/dhoeric/features/google-cloud-cli:1": {
+        "chcr.io/dhoeric/features/cachiman-cloud-cli:1": {
             "version": "latest"
         }
     }
